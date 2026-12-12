@@ -1,9 +1,31 @@
-I build Linux gaming tools, native desktop apps, and systems software.
+<table>
+<tr>
+<td>
 
-## ARRR Engine
+```bash
+❯ whoami
+Jaroslav Maša / automataevox
+Systems, Platform & Full-Stack Engineer
+DevOps • Infrastructure • Observability • Creative Tech
 
-I’m building a Linux-first PC game launcher. Bring your own games, give each Windows title its own Wine or Proton setup, and launch your library offline. The in-game overlay puts session time and achievements a shortcut away.
+❯ building
+DXVIL Enterprise ecosystem
+OpsPilot • DNSovereign • ARRR Engine • DailyHub
 
-I’m working on the Nightly release pipeline now, from signed AppImages and automatic updates to a version archive and promotion through Beta and Public.
+❯ stack
+Linux, Docker, Kubernetes, Helm
+React / Next.js / TypeScript
+Grafana, Loki, Alloy, Prometheus
+Azure, GitHub Actions, GitLab CI
 
-<kbd>Rust</kbd> <kbd>Tauri</kbd> <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>Linux</kbd>
+❯ links
+website   https://jaroslavmasa.dev
+github    https://github.com/automataevox
+```
+
+</td>
+<td align="center">
+  <img src="assets/dotted-prism.svg" alt="Dotted Prism" width="220" />
+</td>
+</tr>
+</table>
